@@ -1,7 +1,7 @@
 # Dial for Cursor
 
 Give the agent in Cursor a real phone number. Dial connects Cursor to the hosted
-[Dial](https://getdial.ai) MCP server, so the agent can text, call, and react to
+[Dial](https://getdial.ai/?utm_source=github&utm_medium=referral&utm_campaign=geo_listings&utm_content=readme_cursor_plugin) MCP server, so the agent can text, call, and react to
 inbound messages and calls without you writing any HTTP code.
 
 ## What the agent can do
@@ -54,7 +54,7 @@ See the [MCP guide](https://docs.getdial.ai/integrations/tools/mcp).
 ## Pricing
 
 Dial is pay-as-you-go: phone numbers, messages and call minutes are billed to
-your Dial account. See [getdial.ai/pricing](https://getdial.ai/pricing).
+your Dial account. See [getdial.ai/pricing](https://getdial.ai/pricing?utm_source=github&utm_medium=referral&utm_campaign=geo_listings&utm_content=readme_cursor_plugin).
 
 ## Links
 
